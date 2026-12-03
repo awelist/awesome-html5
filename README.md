@@ -72,6 +72,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Inspiration & Demos
 
+- [Ant Games](https://antgames.ai/) — Collection of free, no-sign-up HTML5 Canvas and WebGL browser games demonstrating real-time 2D structural physics, 3D ship building, and arcade gameplay.
 - [CodePen](https://codepen.io/) – Front-end playground with HTML5 demos and experiments.
 - [JSFiddle](https://jsfiddle.net/) – Live editor for HTML/CSS/JS code.
 - [CSSDeck](http://cssdeck.com/) – HTML5, CSS3, JS demos and experiments.
