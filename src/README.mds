@@ -1,41 +1,89 @@
-doc "Awesome Name" {
+doc "Awesome HTML5" {
   badges [
     custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
+  | [![DOI](https://zenodo.org/badge/1031057630.svg)](https://doi.org/10.5281/zenodo.19673367) <br />
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
+  |
   | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
   |
-  | > A curated list of resources for
+  | > A curated list of awesome HTML5 resources, tools, frameworks, and learning materials.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | HTML5 is the backbone of modern web development, introducing new semantic elements, APIs, and enhanced capabilities for building accessible and interactive web applications. This list highlights quality tools and resources to help developers harness the full power of HTML5.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Learning Resources" {
+    | - [MDN Web Docs – HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) – Comprehensive reference and tutorials for HTML.
+    | - [HTML.com Tutorials](https://html.com/) – Beginner-friendly HTML tutorials.
+    | - [W3Schools – HTML](https://www.w3schools.com/html/) – Tutorials and examples for HTML elements and usage.
+    | - [HTML5 Doctor](http://html5doctor.com/) – Articles and guidance on using HTML5 elements correctly.
+    | - [HTML5 Rocks (archived)](https://www.html5rocks.com/en/) – Collection of HTML5 tutorials and demos (no longer updated).
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "APIs & Features" {
+    | - [Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API) – Draw graphics using JavaScript.
+    | - [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) – Store data locally in the browser.
+    | - [Web Workers](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API) – Run background scripts.
+    | - [Geolocation API](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API) – Access user's location data.
+    | - [WebSockets API](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API) – Full-duplex communication channels over a single TCP connection.
+    | - [Drag and Drop API](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API) – Native HTML drag-and-drop functionality.
+  }
+
+  section "Boilerplates & Templates" {
+    | - [HTML5 Boilerplate](https://html5boilerplate.com/) – Popular and battle-tested base template for building fast, robust web apps.
+    | - [Initializr](https://www.initializr.com/) – Customizable HTML5 templates based on HTML5 Boilerplate.
+    | - [HTML5 UP](https://html5up.net/) – Responsive HTML5 and CSS3 site templates.
+  }
+
+  section "Frameworks" {
+    | - [Bootstrap](https://getbootstrap.com/) – Front-end framework based on HTML5 and CSS3.
+    | - [Foundation](https://get.foundation/) – Responsive front-end framework with HTML5 components.
+    | - [Materialize](https://materializecss.com/) – Modern responsive front-end framework based on Material Design.
+  }
+
+  section "Validators & Testing Tools" {
+    | - [W3C HTML Validator](https://validator.w3.org/) – Official validator to check HTML for errors and compliance.
+    | - [Nu HTML Checker](https://validator.w3.org/nu/) – W3C’s modern HTML5 validator.
+    | - [HTMLHint](https://htmlhint.com/) – Static code analysis tool for HTML.
+  }
+
+  section "Polyfills" {
+    | - [HTML5 Shiv](https://github.com/aFarkas/html5shiv) – Enables use of HTML5 elements in older versions of IE.
+    | - [Modernizr](https://modernizr.com/) – Detects support for HTML5 and CSS3 features in the user’s browser.
+  }
+
+  section "Inspiration & Demos" {
+    | - [CodePen](https://codepen.io/) – Front-end playground with HTML5 demos and experiments.
+    | - [JSFiddle](https://jsfiddle.net/) – Live editor for HTML/CSS/JS code.
+    | - [CSSDeck](http://cssdeck.com/) – HTML5, CSS3, JS demos and experiments.
+    | - [HTML5test](https://html5test.com/) – See how well your browser supports HTML5.
+  }
+
+  section "Accessibility" {
+    | - [WAI-ARIA Overview](https://www.w3.org/WAI/standards-guidelines/aria/) – W3C guidelines for improving HTML accessibility.
+    | - [The A11Y Project](https://www.a11yproject.com/) – Community-driven effort to make web accessibility easier.
+    | - [MDN Accessibility](https://developer.mozilla.org/en-US/docs/Learn/Accessibility) – Tutorials and guidelines for accessible HTML.
+  }
+
+  section "Books" {
+    | - *HTML5: The Missing Manual* by Matthew MacDonald – Practical guide to HTML5 features and design.
+    | - *Introducing HTML5* by Bruce Lawson and Remy Sharp – Introduction to HTML5 with best practices.
+    | - *HTML5 for Web Designers* by Jeremy Keith – A book designed for designers transitioning to HTML5.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome CSS](https://github.com/awelist/awesome-css)** – Styling and layout with CSS.
+    | - **[Awesome JavaScript](https://github.com/awelist/awesome-javascript)** – Programming with JavaScript for front-end interactivity.
+    | - **[Awesome Web Accessibility](https://github.com/awelist/awesome-web-accessibility)** – Accessible HTML design.
+    | - **[Awesome Web Performance](https://github.com/awelist/awesome-wpo)** – Optimize HTML pages for speed and performance.
   }
 
   section "Contribute" {
@@ -46,16 +94,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
