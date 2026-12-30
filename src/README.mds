@@ -71,10 +71,10 @@ toc = auto
   }
 
   section "Related Awesome Lists" {
-    | - **[Awesome CSS](https://github.com/awelist/awesome-css)** – Styling and layout with CSS.
-    | - **[Awesome JavaScript](https://github.com/awelist/awesome-javascript)** – Programming with JavaScript for front-end interactivity.
-    | - **[Awesome Web Accessibility](https://github.com/awelist/awesome-web-accessibility)** – Accessible HTML design.
-    | - **[Awesome Web Performance](https://github.com/awelist/awesome-wpo)** – Optimize HTML pages for speed and performance.
+    | - [Awesome CSS](https://github.com/awelist/awesome-css) – Styling and layout with CSS.
+    | - [Awesome JavaScript](https://github.com/awelist/awesome-javascript) – Programming with JavaScript for front-end interactivity.
+    | - [Awesome Web Accessibility](https://github.com/awelist/awesome-web-accessibility) – Accessible HTML design.
+    | - [Awesome Web Performance](https://github.com/awelist/awesome-wpo) – Optimize HTML pages for speed and performance.
   }
 
   section "Contribute" {
